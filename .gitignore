@@ -1,0 +1,22 @@
+# Private evidence and original files
+/private-review/
+*.zip
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+*credentials*
+*password*
+*secrets*
+
+# Temporary files
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
+.DS_Store
