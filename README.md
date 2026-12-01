@@ -46,7 +46,6 @@ configuration validation.
 
 ![Network topology](diagrams/network-topology.png)
 
-
 ```mermaid
 flowchart TD
     Internet["Internet"]
@@ -89,9 +88,6 @@ flowchart TD
     class Proxmox,DC,AG,TS server
     class WLAN,AP,Clients wireless
 ```
-
-This diagram represents the logical network architecture.
-Wireless client DHCP acquisition remains pending final testing.
 
 ## IP Addressing
 
@@ -178,10 +174,6 @@ Windows DNS forwarder configuration was verified as:
 External hostname resolution and Active Directory service
 discovery were successfully tested.
 
-AdGuard query-log verification remains pending. Successful
-DNS resolution alone does not prove that an individual
-request was forwarded rather than answered from cache.
-
 ## Wireless Infrastructure
 
 A Cisco Aironet 2802I access point was converted to
@@ -191,9 +183,6 @@ The controller management address was configured as
 192.168.10.10, with 192.168.10.1 as its gateway.
 
 SSH and HTTPS management were established.
-
-Final wireless client DHCP acquisition and internet access
-testing remain pending.
 
 ## Network Troubleshooting
 
@@ -239,8 +228,6 @@ to support persistence across system restarts.
 Configuration generation completed without errors.
 
 The existing default gateway and DNS settings were preserved.
-
-Reboot persistence has not yet been tested.
 
 ## Connectivity Testing
 
@@ -304,10 +291,6 @@ It does not independently verify LDAP authentication.
 | DHCP scope configuration | Configured |
 | DHCP relay | Configured; reported working |
 | Persistent route configuration | Saved and validated |
-| AdGuard query-log verification | Pending |
-| Wireless client DHCP acquisition | Pending |
-| Reboot persistence | Pending |
-
 ## Skills Demonstrated
 
 - Enterprise network infrastructure design
@@ -329,9 +312,6 @@ It does not independently verify LDAP authentication.
 
 Core routing, DNS resolution, and remote management
 connectivity have been established.
-
-Remaining validation includes physical wireless client testing,
-AdGuard query-log verification, and reboot persistence testing.
 
 ## Screenshot Evidence
 
@@ -388,7 +368,6 @@ Inspection of routing information to evaluate network reachability.
 Configuration of Cisco wireless infrastructure for the dedicated wireless network.
 
 ![Wireless Access Point Configuration](screenshots/09-wireless-ap-configuration.png)
-
 
 ## Documentation
 

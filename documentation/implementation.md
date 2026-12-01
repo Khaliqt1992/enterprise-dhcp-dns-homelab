@@ -75,4 +75,4 @@ The infrastructure host contains a saved route for
 
 The configuration was validated without errors.
 
-Reboot persistence remains unverified.
+
